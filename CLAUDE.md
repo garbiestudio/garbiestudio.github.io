@@ -1,0 +1,1 @@
+Esta web se sube con GitHub Desktop. El hook pre-commit actualiza solo la versión (?v=) de styles.css, main.js, logo.svg y /vendor en index.html. Si se añade un archivo CSS o JS nuevo, ponle también ?v= con el mismo formato. Cada SVG nuevo lleva tamaño y colores por defecto en el propio SVG.
