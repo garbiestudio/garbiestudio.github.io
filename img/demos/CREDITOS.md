@@ -1,6 +1,6 @@
 # Créditos de las fotos de las maquetas
 
-Todas las fotos son de Unsplash, con la [licencia de Unsplash](https://unsplash.com/license): uso gratuito, también comercial, sin obligación de citar al autor. Se han recortado, reducido y convertido a WebP. En `peluqueria.webp` además se ha difuminado el reflejo de una marca en un espejo.
+Todas las fotos son de Unsplash, con la [licencia de Unsplash](https://unsplash.com/license): uso gratuito, también comercial, sin obligación de citar al autor. Se han recortado, reducido y convertido a WebP. En `peluqueria.webp` además se ha borrado el reflejo de una marca en un espejo.
 
 | Archivo | Maqueta | Autor | Foto | Licencia |
 |---|---|---|---|---|
