@@ -25,11 +25,11 @@ Hyper-local: focused only on PAU 5 and Playa de San Juan, bilingual by default b
 ## Brand Commitments
 - Name: Garbí Estudio (garbiestudio in handles). Slogan: "El viento que trae clientes a tu negocio".
 - Logo: lowercase serif "garbí", "ESTUDIO" below, three wind lines above (logo.svg, also the favicon).
-- Colours (pinned by the brief): cream #F2EBDF, alternate #E9E0D1, ink #1D1913; blue #0E3F63 and gold #E8B04A only in details.
+- Colours (pinned by the brief), dark theme: ground #0B0B0C, alternate #121214, cards #18181B, text #F2EEE6, secondary #A1A1AA; gold #E8B04A is the only accent, used sparingly. No decorative illustrations.
 - Tone: close, plain and reliable; Mediterranean aesthetic. Serif for headings, sans for text.
 
 ## Evidence on Hand
-No real client work, testimonials or photos yet. The six example sites are invented businesses (".ejemplo" addresses) and must stay described as invented. Visuals are CSS/SVG only. Do not invent reviews, figures or clients.
+No real client work, testimonials or photos yet. The six example sites are invented businesses (".ejemplo" addresses) and must stay described as invented. Visuals are plain CSS blocks and type. Do not invent reviews, figures or clients.
 
 ## Product Principles
 - Trust before persuasion: plain facts, no hype.

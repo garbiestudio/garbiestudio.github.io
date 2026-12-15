@@ -32,13 +32,6 @@ const spy = new IntersectionObserver(entries => entries.forEach(e => {
 }), { rootMargin: '-50% 0px -50% 0px' });
 navLinks.forEach(a => spy.observe(document.querySelector(a.hash)));
 
-// Card illustrations play once, when each card comes into view.
-document.documentElement.classList.add('js');
-const play = new IntersectionObserver(entries => entries.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('is-in'); play.unobserve(e.target); }
-}), { threshold: 0.4 });
-document.querySelectorAll('.card').forEach(c => play.observe(c));
-
 if (window.gsap && window.ScrollTrigger && window.Lenis) {
   gsap.registerPlugin(ScrollTrigger);
 
@@ -99,7 +92,7 @@ if (window.gsap && window.ScrollTrigger && window.Lenis) {
 
     // 03 · What's included: the row of cards slides sideways.
     const cards = document.querySelector('.cards');
-    const travel = () => cards.scrollWidth - cards.clientWidth;
+    const travel = () => Math.max(0, cards.offsetWidth - cards.parentElement.clientWidth + 2 * parseFloat(getComputedStyle(cards.parentElement).paddingLeft));
     pins.incluye = pin('#incluye', () => '+=' + travel() * 1.3, { animation: gsap.to(cards, { x: () => -travel(), ease: 'none' }), scrub: true });
 
     // Anchors: a pinned section moves with the scroll, so jump to where its pin starts.
