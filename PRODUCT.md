@@ -17,7 +17,7 @@ Hyper-local: focused only on PAU 5 and Playa de San Juan, bilingual by default b
 
 ## Capabilities and Constraints
 - Static HTML, CSS and JS on GitHub Pages. No frameworks, no build step.
-- Local vendor libraries only (GSAP + ScrollTrigger, Lenis in /vendor). Google Fonts is the only external request (Source Serif 4, Libre Franklin). No CDNs, no third-party scripts, no cookies, no analytics.
+- Local vendor libraries only (GSAP + ScrollTrigger, Lenis in /vendor). Fonts (Source Serif 4, Libre Franklin) are served from /vendor/fonts; no external requests. No CDNs, no third-party scripts, no cookies, no analytics.
 - ES/EN switch changes every text without reloading.
 - No prices or offers on the site. No personal names, phones or addresses.
 - Contact is a mailto link and Instagram only; no server forms.
