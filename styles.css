@@ -126,15 +126,15 @@ h1 span { display: block; }
   .head { grid-template-columns: minmax(0, 1fr) 380px; align-items: end; gap: 48px; }
 }
 
-/* Mini websites: sized by their window through container units. Grey blocks stand for photos. */
+/* Mini websites: sized by their window through container units. Photos are darkened to sit in the theme. */
 .page { position: relative; display: flex; flex-direction: column; height: 100%; font: 400 1.85cqi/1.4 var(--sans); background: var(--p); color: var(--text); }
 .page i { font-style: normal; }
-.ph { min-height: 0; background: linear-gradient(155deg, #4A4A4F, #2C2C30 55%, #1F1F22); }
+.ph { width: 100%; height: 100%; min-height: 0; object-fit: cover; background: #1F1F22; filter: brightness(.8); }
 .m-nav { display: flex; align-items: center; gap: 1.6em; padding: 1.1em 2.2em; }
 .m-nav b { margin-right: auto; font: 400 1.6em/1.2 var(--serif); }
 .m-nav i, .m-copy i { border-radius: var(--r, 9em); background: var(--c); color: var(--bg); font-weight: 500; }
 .m-nav i { padding: .5em 1.2em; }
-.m-hero { position: relative; flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; }
+.m-hero { position: relative; flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr); overflow: hidden; }
 .m-copy { position: relative; display: grid; align-content: center; justify-items: start; gap: .9em; padding: 1em 2.2em; }
 .m-copy small { font-size: 1em; color: #B4B4BC; }
 .m-copy strong { font: 400 3.8em/1.06 var(--serif); letter-spacing: -.02em; text-wrap: balance; }
@@ -150,7 +150,7 @@ h1 span { display: block; }
 .p-duna { --p: #1A1816; --c: #E9DFD2; --r: 0; }
 .p-duna .m-nav b { font: 400 1.3em var(--sans); }
 .p-duna .m-hero { grid-template-columns: 1fr; }
-.p-duna .ph { position: absolute; inset: 0; background: linear-gradient(180deg, #2B2826, #45413D 60%, #35312E); }
+.p-duna .ph { position: absolute; inset: 0; filter: brightness(.5); }
 .p-duna .m-copy { justify-items: center; text-align: center; }
 .p-duna .m-copy small { color: #D0CCC6; }
 .p-duna .m-copy strong { font-size: 4.6em; }
@@ -159,7 +159,7 @@ h1 span { display: block; }
 .p-posi { --p: #101514; --c: #B7D0C8; --r: .5em; }
 .p-posi .m-copy strong { font: 600 3.5em/1.08 var(--sans); letter-spacing: -.03em; }
 .p-posi .m-frame { position: relative; min-height: 0; padding: 1em 2.2em 2.2em 0; }
-.p-posi .ph { height: 100%; border-radius: 1em; }
+.p-posi .ph { border-radius: 1em; }
 .m-card { position: absolute; left: -2.5em; bottom: 4em; display: grid; padding: 1.1em 1.5em; border: 1px solid rgba(255, 255, 255, .1); border-radius: .8em; background: #1B2321; box-shadow: 0 1em 2.5em -1em rgba(0, 0, 0, .7); }
 .m-card b { font-size: 1.4em; font-weight: 600; }
 
@@ -172,7 +172,7 @@ h1 span { display: block; }
 
 .p-salitre { --p: #121110; --c: #DCC7A4; --r: 0; }
 .p-salitre .m-hero { grid-template-columns: 1.25fr 1fr; }
-.p-salitre .ph { margin-left: 2.2em; }
+.p-salitre .ph { width: calc(100% - 2.2em); margin-left: 2.2em; }
 .p-salitre .m-row div { padding-left: 1.2em; border-left: 1px solid rgba(255, 255, 255, .16); }
 
 .p-buga { --p: #161315; --c: #DDC6D2; }
@@ -180,20 +180,19 @@ h1 span { display: block; }
 .m-tiles { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 1em; min-height: 0; padding: .4em 2.2em 1.8em 0; }
 .m-tiles > div { display: flex; flex-direction: column; gap: .3em; min-height: 0; }
 .m-tiles .ph { flex: 1; border-radius: .5em; }
-.m-tiles > :nth-child(2) .ph, .m-tiles > :nth-child(3) .ph { background: linear-gradient(200deg, #55555B, #333338 60%, #26262A); }
 
 @container (max-aspect-ratio: 1 / 1) {
   .page { font-size: 4.1cqi; }
   .m-nav { padding: 1em 1.3em; }
   .m-nav span { display: none; }
   .m-hero, .p-gavina .m-hero, .p-salitre .m-hero, .p-buga .m-hero { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); }
-  .p-duna .m-hero { grid-template-rows: 1fr; }
+  .p-duna .m-hero { grid-template-rows: minmax(0, 1fr); }
   .m-copy { gap: .7em; padding: 1.1em 1.3em 1.5em; }
   .m-copy strong, .p-duna .m-copy strong { font-size: 2.6em; }
   .p-posi .m-copy strong, .p-gavina .m-copy strong { font-size: 2.2em; }
   .p-gavina .m-hero { margin: 0 1.3em; }
   .p-salitre .m-copy { order: -1; }
-  .p-salitre .ph { margin: 0 1.3em; }
+  .p-salitre .ph { width: calc(100% - 2.6em); margin: 0 1.3em; }
   .p-posi .m-frame { padding: 0 1.3em 1.3em; }
   .m-card { left: 2.2em; bottom: 2.2em; }
   .m-tiles { grid-template-rows: 1fr; padding: 0 1.3em 1.2em; }

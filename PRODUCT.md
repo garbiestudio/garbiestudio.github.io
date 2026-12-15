@@ -29,7 +29,7 @@ Hyper-local: focused only on PAU 5 and Playa de San Juan, bilingual by default b
 - Tone: close, plain and reliable; Mediterranean aesthetic. Serif for headings, sans for text.
 
 ## Evidence on Hand
-No real client work, testimonials or photos yet. The six example sites are invented businesses (".ejemplo" addresses) and must stay described as invented. Visuals are plain CSS blocks and type. Do not invent reviews, figures or clients.
+No real client work, testimonials or photos yet. The six example sites are invented businesses (".ejemplo" addresses) and must stay described as invented. Visuals are type plus free Unsplash photos inside the example sites (local, credited in img/demos/CREDITOS.md). Do not invent reviews, figures or clients.
 
 ## Product Principles
 - Trust before persuasion: plain facts, no hype.
