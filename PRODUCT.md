@@ -17,7 +17,7 @@ Hyper-local: focused only on PAU 5 and Playa de San Juan, bilingual by default b
 
 ## Capabilities and Constraints
 - Static HTML, CSS and JS on GitHub Pages. No frameworks, no build step.
-- Local vendor libraries only (GSAP + ScrollTrigger, Lenis in /vendor). No CDNs, no third-party scripts, no Google Fonts, no cookies, no analytics.
+- Local vendor libraries only (GSAP + ScrollTrigger, Lenis in /vendor). Google Fonts is the only external request (Source Serif 4, Libre Franklin). No CDNs, no third-party scripts, no cookies, no analytics.
 - ES/EN switch changes every text without reloading.
 - No prices or offers on the site. No personal names, phones or addresses.
 - Contact is a mailto link and Instagram only; no server forms.
@@ -25,11 +25,11 @@ Hyper-local: focused only on PAU 5 and Playa de San Juan, bilingual by default b
 ## Brand Commitments
 - Name: Garbí Estudio (garbiestudio in handles). Slogan: "El viento que trae clientes a tu negocio".
 - Logo: lowercase serif "garbí", "ESTUDIO" below, three wind lines above (logo.svg, also the favicon).
-- Colours (pinned by the brief): Mediterranean blue #1F6F9E and #0E3F63, cream #F4EDE1, gold accent #E8B04A.
+- Colours (pinned by the brief): cream #F2EBDF, alternate #E9E0D1, ink #1D1913; blue #0E3F63 and gold #E8B04A only in details.
 - Tone: close, plain and reliable; Mediterranean aesthetic. Serif for headings, sans for text.
 
 ## Evidence on Hand
-No real client work, testimonials or photos yet. The three examples (hair salon, physio, English academy) are invented businesses and must stay labelled "Ejemplo"/"Example". Visuals are CSS/SVG only. Do not invent reviews, figures or clients.
+No real client work, testimonials or photos yet. The six example sites are invented businesses (".ejemplo" addresses) and must stay described as invented. Visuals are CSS/SVG only. Do not invent reviews, figures or clients.
 
 ## Product Principles
 - Trust before persuasion: plain facts, no hype.
